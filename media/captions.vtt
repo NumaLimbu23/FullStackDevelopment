@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:15.000
+Welcome to Lecture Recording 04 on Responsive Web Architecture.
+
+00:00:15.000 --> 00:00:35.000
+In this walkthrough, we demonstrate fluid layout containers using CSS Grid and Flexbox.
+
+00:00:35.000 --> 00:00:55.000
+Media queries adjust column templates and navigation alignment across tablet and mobile breakpoints.
+
+00:00:55.000 --> 00:01:11.000
+Always validate your HTML5 and CSS3 files before deploying your project to the server.
